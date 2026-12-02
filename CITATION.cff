@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "brats-xai-benchmark"
+type: software
+license: MIT
+authors:
+  - family-names: Olabode
+    given-names: Ayotola Hannah
+  - family-names: Iorumbur
+    given-names: Aondona Moses
+  - family-names: Raymond
+    given-names: Confidence
+  - family-names: Onifade
+    given-names: Olufade Williams
+preferred-citation:
+  type: conference-paper
+  title: "Benchmarking Explainable AI for Brain Tumour Segmentation and Classification in African MRI"
+  authors:
+    - family-names: Olabode
+      given-names: Ayotola Hannah
+    - family-names: Iorumbur
+      given-names: Aondona Moses
+    - family-names: Raymond
+      given-names: Confidence
+    - family-names: Onifade
+      given-names: Olufade Williams
+  collection-title: "Medical Image Computing and Computer Assisted Intervention - MICCAI 2026 Workshops and Challenges"
+  publisher:
+    name: "Springer Nature Switzerland"
+  volume: "17265"
+  year: 2026
+  url: "https://papers.miccai.org/miccai-2026-sat/paper/MIRASOL_053.pdf"

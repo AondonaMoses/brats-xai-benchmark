@@ -1,0 +1,8 @@
+preprocess:
+  n_train_gli: 146
+  n_folds: 5
+  seed: 42
+
+slices:
+  offset: 3
+  exclude_bg: true

@@ -1,34 +1,37 @@
-# Python
 __pycache__/
 *.py[cod]
 *.egg-info/
-.venv/
-venv/
-
-# Data & checkpoints
-data/
-*.ckpt
-*.pt
-*.pth
-*.onnx
-*.nii
-*.nii.gz
-
-# Results / logs (keep structure + tracked summary files, ignore run artefacts)
-results/*
-!results/.gitkeep
-!results/key_results.csv
-figures/*.png
-!figures/.gitkeep
-!figures/classification_xai_metrics.png
-wandb/
-runs/
-*.log
-
-# Notebooks
 .ipynb_checkpoints/
-
-# OS / editor
 .DS_Store
 .vscode/
 .idea/
+
+venv/
+.venv/
+ENV/
+.env
+
+data/
+checkpoints/
+logs/
+runs/
+wandb/
+
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.nii
+*.nii.gz
+*.npy
+*.npz
+*.h5
+*.log
+*.out
+*.err
+
+results/*
+!results/.gitkeep
+!results/key_results.csv
+figures/*
+!figures/classification_xai_metrics.png
